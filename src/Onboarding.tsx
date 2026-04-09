@@ -13,10 +13,15 @@ export function Onboarding() {
 
   return (
     <div className="min-h-full flex flex-col max-w-2xl mx-auto px-6 sm:px-10">
-      <header className="pt-10 pb-8">
+      <header className="pt-10 pb-14 flex justify-center">
         <h1
-          className="text-3xl tracking-tight"
-          style={{ fontFamily: "var(--font-serif)", fontWeight: 500 }}
+          className="text-2xl tracking-wide px-4 py-1"
+          style={{
+            fontFamily: "var(--font-serif)",
+            fontWeight: 500,
+            borderLeft: "2px solid var(--color-accent)",
+            borderRight: "2px solid var(--color-accent)",
+          }}
         >
           Outings
         </h1>

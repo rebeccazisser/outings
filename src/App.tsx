@@ -103,46 +103,6 @@ function Header({ active, onChange }: { active: Tab; onChange: (t: Tab) => void 
   );
 }
 
-function Placeholder({
-  eyebrow,
-  title,
-  body,
-}: {
-  eyebrow: string;
-  title: string;
-  body: string;
-}) {
-  return (
-    <section className="mt-10">
-      <p
-        className="text-[11px] uppercase mb-4"
-        style={{
-          color: "var(--color-accent)",
-          letterSpacing: "0.18em",
-          fontWeight: 500,
-        }}
-      >
-        {eyebrow}
-      </p>
-      <h2
-        className="text-5xl sm:text-6xl mb-5 leading-[1.02]"
-        style={{
-          fontFamily: "var(--font-serif)",
-          fontWeight: 500,
-          letterSpacing: "-0.025em",
-        }}
-      >
-        {title}
-      </h2>
-      <p
-        className="text-lg leading-relaxed max-w-md"
-        style={{ color: "var(--color-muted)" }}
-      >
-        {body}
-      </p>
-    </section>
-  );
-}
 
 function CalendarView() {
   return <Calendar />;
